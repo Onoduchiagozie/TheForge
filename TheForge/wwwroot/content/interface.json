@@ -1,0 +1,106 @@
+{
+  "brand": "Kabam",
+  "project": "The Kaban Project",
+  "nav": {
+    "Chat": "Chat",
+    "Archive": "Archive",
+    "History": "History",
+    "Settings": "Settings"
+  },
+  "modes": {
+    "Explorer": "Explorer",
+    "Narrator": "Narrator",
+    "Focus": "Focus",
+    "Wide Net": "Wide Net"
+  },
+  "chat": {
+    "explorerTitle": "Investigate the lore",
+    "narratorTitle": "Revisit a scene",
+    "explorerHint": "Trace a question through the books and read the passages behind the answer.",
+    "narratorHint": "Describe the moment you remember. Follow its story back to the source.",
+    "input": "Ask a question…",
+    "send": "Send",
+    "stop": "Stop",
+    "you": "You",
+    "example": {
+      "Explorer": "Why was sorcery banned at the Council of Nikaea?",
+      "Narrator": "Revisit the confrontation between Magnus and Leman Russ on Prospero."
+    },
+    "featured": "From the Scene Archive"
+  },
+  "books": {
+    "short": "Books",
+    "title": "Book library",
+    "search": "Search title, author or series",
+    "filters": "Filters",
+    "clear": "Clear",
+    "apply": "Apply selection",
+    "empty": "No matching books. Try another title or clear the filters.",
+    "all": "All books",
+    "selected": "Selected",
+    "category": "All categories",
+    "cancel": "Cancel",
+    "hh": "Horus Heresy",
+    "rules": "Rulebooks"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Appearance",
+    "font": "Reading font",
+    "size": "Text size",
+    "preview": "Reading preview",
+    "motion": "Query animations",
+    "haptics": "Query haptics",
+    "choices": {
+      "Graphite": "Graphite",
+      "Slate": "Slate",
+      "Parchment": "Parchment",
+      "Serif": "Serif",
+      "Sans": "Sans",
+      "Mono": "Mono"
+    }
+  },
+  "guide": {
+    "title": "Field guide"
+  },
+  "history": {
+    "title": "Conversations",
+    "new": "New conversation"
+  },
+  "stages": {
+    "sending": "Sending",
+    "loading": "Loading",
+    "planning": "Planning the search",
+    "checking": "Checking evidence",
+    "embedding": "Encoding query",
+    "retrieving": "Searching the archive",
+    "reranking": "Ranking passages",
+    "generating": "Composing reply",
+    "incoming": "Incoming reply",
+    "streaming": "Streaming",
+    "complete": "Complete",
+    "stopped": "Stopped",
+    "error": "Reply interrupted"
+  },
+  "screens": {
+    "Explorer": "Explorer",
+    "Narrator": "Narrator",
+    "SceneArchive": "Scene Archive",
+    "Conversation": "‹ Conversation",
+    "BackToArchive": "‹ Scene Archive",
+    "explorerHelp": "Ask why an event happened or how a character made a decision. Read the sources below the reply.",
+    "narratorHelp": "Describe a scene as you remember it. Focus narrows retrieval. Wide Net searches more broadly. Use Books to limit a query to specific titles.",
+    "archiveHelp": "Browse ranked chronicles or search by character, scene, and book. Open a chronicle to read it or discuss it in Narrator.",
+    "noticeTitle": "Notice & attribution",
+    "noticeBody": "The Kaban Project is an unofficial fan project. Warhammer 40,000 belongs to its respective rights holders. Refer to the cited books for the original material.",
+    "contactDeveloper": "Contact the developer",
+    "sourceTitle": "Source reference",
+    "bookPreview": "Book preview",
+    "loadingPassages": "Loading passages…",
+    "noPassages": "No passages available.",
+    "shareScene": "Share scene",
+    "discussScene": "Discuss in Narrator",
+    "archiveSearch": "Search scenes, characters or books"
+  }
+}
+

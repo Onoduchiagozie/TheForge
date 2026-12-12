@@ -21,6 +21,47 @@ a {
     text-decoration: none;
 }
 
+.mobile-app-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    padding: 10px 14px;
+    border: 1px solid #806b42;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #28271f, #1b2029);
+    color: #f1d58b;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: border-color 140ms ease, background 140ms ease, transform 140ms ease;
+}
+
+.mobile-app-download:hover {
+    transform: translateY(-1px);
+    border-color: #dfbd70;
+    background: #302c22;
+}
+
+.mobile-app-download:focus-visible {
+    outline: 2px solid #f1d58b;
+    outline-offset: 3px;
+}
+
+.mobile-app-download__mark {
+    display: grid;
+    width: 24px;
+    height: 24px;
+    place-items: center;
+    border-radius: 50%;
+    background: #3d3423;
+    font-size: 1rem;
+}
+
+.mobile-app-download__arrow {
+    margin-left: 5px;
+    color: #c7b47c;
+}
+
 .shell {
     display: grid;
     grid-template-columns: 240px 1fr;
@@ -184,3 +225,4 @@ button:disabled {
         border-bottom: 1px solid #232838;
     }
 }
+
